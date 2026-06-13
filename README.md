@@ -1,2 +1,2 @@
 # cloudops-dashboard
-Repo created for hands on practice on Kubernetes, Terraform, Gateway API, Helm, Prometheus &amp; Grafana
+Repo created for hands on practice on Kubernetes, Gateway API, Helm, Prometheus &amp; Grafana
